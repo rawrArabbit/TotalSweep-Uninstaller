@@ -144,3 +144,7 @@ You can also choose either mode directly:
 totalsweep-uninstall --keep-data
 totalsweep-uninstall --purge
 ```
+
+## License
+
+TotalSweep's source code is licensed under the [GPL-3.0](LICENSE).
