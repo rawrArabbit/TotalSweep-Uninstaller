@@ -148,3 +148,5 @@ totalsweep-uninstall --purge
 ## License
 
 TotalSweep's source code is licensed under the [GPL-3.0](LICENSE).
+
+Copyright © 2026 rawrArabbit.
