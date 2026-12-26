@@ -22,13 +22,15 @@ It is especially useful if you prefer using a GUI, are not very comfortable with
 
 ## Install TotalSweep
 
-Download `TotalSweep-Uninstaller-8.10.1.rpm` from the latest release.
+Download the RPM package from the latest release.
 
 If the RPM was downloaded to your `Downloads` folder:
 
 ```bash
-sudo dnf install "$HOME/Downloads/TotalSweep-Uninstaller-8.10.1.rpm"
+sudo dnf install "$HOME"/Downloads/TotalSweep-Uninstaller-*.rpm
 ```
+
+If multiple TotalSweep RPM files are present, replace `*` with the version number you wish to install.
 
 If you downloaded it somewhere else, replace the path with the actual location of the RPM.
 
