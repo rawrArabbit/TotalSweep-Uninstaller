@@ -22,7 +22,7 @@ It is especially useful if you prefer using a GUI, are not very comfortable with
 
 ## Install TotalSweep
 
-Download the RPM package from the latest release.
+Download the RPM package from the [latest release](https://github.com/rawrArabbit/TotalSweep-Uninstaller/releases/latest).
 
 If the RPM was downloaded to your `Downloads` folder:
 
